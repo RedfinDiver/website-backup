@@ -8,7 +8,7 @@ proxy:
   mailhog:
     - mailhog.local
 config:
-  php: '8.2'
+  php: 
   via: apache
 services:
   appserver:
